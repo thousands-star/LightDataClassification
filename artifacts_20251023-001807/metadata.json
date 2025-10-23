@@ -1,0 +1,13 @@
+{
+  "created_at": "20251023-001807",
+  "models": [
+    "log_clf.joblib",
+    "mlp.joblib",
+    "rf.joblib",
+    "cnn_best.pth"
+  ],
+  "has_scaler": true,
+  "has_label_encoder": true,
+  "split": "70/15/15",
+  "notes": "Saved from baseline comparison cell."
+}
